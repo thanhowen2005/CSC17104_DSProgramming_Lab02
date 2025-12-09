@@ -138,7 +138,8 @@ Cấu trúc thư mục của dự án được tổ chức như sau:
 ├── source/
 │   └── visualization.py             # Module hỗ trợ trực quan hóa dùng trong 01_data_exploration.ipynb
 │
-└── README.md                        # Tài liệu hướng dẫn dự án
+├── README.md                        # Tài liệu hướng dẫn dự án
+└── requirements.txt                 # Danh sách thư viện cần thiết
 
 ---
 

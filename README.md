@@ -3,6 +3,12 @@
 > **Dự án Khoa học dữ liệu: Dự đoán khách hàng rời bỏ (Customer Churn) sử dụng các thuật toán Machine Learning được cài đặt thủ công  bằng thư viện NumPy.**
 
 ---
+### 👤 Thông tin sinh viên
+* **Họ và tên:** Nguyễn Thanh Owen
+* **MSSV:** 23127447
+* **Môn học:** Lập trình cho khoa học dữ liệu (CSC17104)
+* **Github:** https://github.com/thanhowen2005/CSC17104_DSProgramming_Lab02
+---
 
 ## Mục lục (Table of Contents)
 
@@ -15,7 +21,7 @@
 7. [Cấu trúc dự án](#7-project-structure)
 8. [Thách thức & Giải pháp](#8-challenges--solutions)
 9. [Hướng phát triển](#9-future-improvements)
-10. [Tác giả](#10-contributors)
+10. [Tác giả](#10-Acknowledgements)
 
 ---
 
@@ -71,12 +77,39 @@ Quy trình được chia thành 3 giai đoạn, ưu tiên sử dụng **NumPy** 
 ---
 
 ## 4. Installation & Setup
-Yêu cầu Python 3.8+ và các thư viện sau:
+Yêu cầu Python 3.8+ và thực hiện theo các bước sau:
 
+**Bước 1: Clone dự án**
+Tải mã nguồn về máy tính:
 ```bash
-# Cài đặt các thư viện cần thiết
-pip install numpy pandas matplotlib seaborn scikit-learn
+git clone https://github.com/thanhowen2005/CSC17104_DSProgramming_Lab02.git
+cd CSC17104_DSProgramming_Lab02
 ```
+
+**Bước 2: Tạo môi trường ảo**
+
+**Đối với windows:**
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**Đối với macOS/Linux**
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+**Bước 3: Cài đặt các thư viện cần thiết**
+```bash
+pip install -r requirements.txt
+```
+
+**Bước 4: Khởi chạy Jupyter Notebook**
+```bash
+jupyter notebook
+```
+Điều hướng vào thư mục `notebooks` và mở file `01_data_exploration.ipynb` để bắt đầu.
 
 ## 5. Usage
 Để tái hiện lại kết quả của dự án, vui lòng thực hiện tuần tự các bước sau trong môi trường Jupyter Notebook hoặc VS Code:
@@ -167,9 +200,10 @@ Cấu trúc thư mục của dự án được tổ chức như sau:
 
 ---
 
-## 10. Contributors
+## 10. Acknowledgements
 Dự án sử dụng dữ liệu từ Kaggle:
 
-- **Tên dữ liệu:** BankChurners.csv  
-- **Nguồn dữ liệu:** [Kaggle](https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers)  
-- **Mô tả:** Dữ liệu khách hàng ngân hàng, bao gồm thông tin cá nhân và hành vi giao dịch, dùng để dự đoán khả năng rời bỏ dịch vụ.  
+- **Tác giả**: Sakshi Goyal
+- **Tên bộ dữ liệu**: Credit Card Customers
+- **Nguồn (Source)**: [Kaggle Repository](https://www.kaggle.com/datasets/sakshigoyal7/credit-card-customers)
+- **License: CC0**: Public Domain (Sử dụng công cộng)
